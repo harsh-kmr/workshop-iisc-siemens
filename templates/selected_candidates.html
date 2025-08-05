@@ -1,0 +1,128 @@
+{% extends "base.html" %}
+
+{% block title %}Selected Candidates{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <h1 class="section-header text-center mb-5">Selected Candidates</h1>
+    
+    {% if candidates %}
+    <div class="candidates-table">
+        <div class="table-responsive">
+            <table class="table table-hover mb-0">
+                <thead>
+                    <tr>
+                        <th>S.No.</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Institution</th>
+                        <th>Category</th>
+                        <th>Research Area</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for candidate in candidates %}
+                    <tr>
+                        <td>{{ loop.index }}</td>
+                        <td>
+                            <strong>{{ candidate.name }}</strong>
+                        </td>
+                        <td>{{ candidate.email }}</td>
+                        <td>{{ candidate.institution }}</td>
+                        <td>
+                            {% if candidate.category == 'Student' %}
+                                <span class="badge bg-primary">{{ candidate.category }}</span>
+                            {% elif candidate.category == 'Faculty' %}
+                                <span class="badge bg-success">{{ candidate.category }}</span>
+                            {% else %}
+                                <span class="badge bg-warning">{{ candidate.category }}</span>
+                            {% endif %}
+                        </td>
+                        <td>{{ candidate.research_area }}</td>
+                        <td>
+                            {% if candidate.status == 'Confirmed' %}
+                                <span class="badge bg-success">
+                                    <i class="fas fa-check me-1"></i>{{ candidate.status }}
+                                </span>
+                            {% elif candidate.status == 'Pending' %}
+                                <span class="badge bg-warning">
+                                    <i class="fas fa-clock me-1"></i>{{ candidate.status }}
+                                </span>
+                            {% else %}
+                                <span class="badge bg-secondary">{{ candidate.status }}</span>
+                            {% endif %}
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+    
+    <!-- Summary Statistics -->
+    <div class="row mt-5">
+        <div class="col-md-3">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h3 class="text-primary">{{ candidates|length }}</h3>
+                    <p class="card-text">Total Selected</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h3 class="text-success">{{ candidates|selectattr('status', 'equalto', 'Confirmed')|list|length }}</h3>
+                    <p class="card-text">Confirmed</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h3 class="text-warning">{{ candidates|selectattr('status', 'equalto', 'Pending')|list|length }}</h3>
+                    <p class="card-text">Pending</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h3 class="text-info">{{ candidates|selectattr('category', 'equalto', 'Student')|list|length }}</h3>
+                    <p class="card-text">Students</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    {% else %}
+    <div class="text-center">
+        <div class="card">
+            <div class="card-body py-5">
+                <i class="fas fa-users fa-3x text-muted mb-3"></i>
+                <h4>No candidates selected yet</h4>
+                <p class="text-muted">The selection process is ongoing. Please check back later.</p>
+                <a href="{{ url_for('registration') }}" class="btn btn-primary">
+                    <i class="fas fa-user-plus me-2"></i>Register Now
+                </a>
+            </div>
+        </div>
+    </div>
+    {% endif %}
+</div>
+
+<!-- Important Notice -->
+<div class="container">
+    <div class="alert alert-info" role="alert">
+        <h5 class="alert-heading"><i class="fas fa-info-circle me-2"></i>Important Notice</h5>
+        <p>Selected candidates will receive an email with detailed instructions including:</p>
+        <ul class="mb-0">
+            <li>Workshop schedule and venue details</li>
+            <li>Pre-workshop preparation materials</li>
+            <li>Payment confirmation details</li>
+            <li>Contact information for queries</li>
+        </ul>
+    </div>
+</div>
+{% endblock %}

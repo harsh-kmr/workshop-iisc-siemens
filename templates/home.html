@@ -1,0 +1,127 @@
+{% extends "base.html" %}
+
+{% block title %}{{ data.title }} - {{ data.subtitle }}{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h1>{{ data.title }}</h1>
+                <p class="lead">{{ data.subtitle }}</p>
+                <a href="{{ url_for('registration') }}" class="btn btn-light btn-lg">
+                    <i class="fas fa-user-plus me-2"></i>Register Now
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section class="stats-section">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3">
+                <div class="stat-item">
+                    <span class="stat-number">2</span>
+                    <span class="stat-label">Days</span>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="stat-item">
+                    <span class="stat-number">4</span>
+                    <span class="stat-label">Expert Speakers</span>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="stat-item">
+                    <span class="stat-number">50</span>
+                    <span class="stat-label">Participants</span>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="stat-item">
+                    <span class="stat-number">12</span>
+                    <span class="stat-label">Sessions</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section class="about-section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                <h2 class="section-header text-center">About the Workshop</h2>
+                <p class="lead text-center">{{ data.about }}</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Scope Section -->
+<section class="py-5">
+    <div class="container">
+        <h2 class="section-header text-center">Workshop Scope</h2>
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                {% for item in data.scope %}
+                <div class="scope-item">
+                    <i class="fas fa-check-circle me-3 text-primary"></i>
+                    {{ item }}
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Speakers Section -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="section-header text-center">Our Speakers</h2>
+        <div class="row">
+            {% for speaker in data.speakers %}
+            <div class="col-lg-6 col-md-6 mb-4">
+                <div class="card speaker-card h-100">
+                    <div class="speaker-img">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">{{ speaker.name }}</h5>
+                        <p class="card-text text-muted">{{ speaker.title }}</p>
+                        <p class="card-text">
+                            <small class="text-primary">
+                                <i class="fas fa-star me-1"></i>
+                                {{ speaker.expertise }}
+                            </small>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<!-- Call to Action -->
+<section class="py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-header">Ready to Join Us?</h2>
+                <p class="lead mb-4">Don't miss this opportunity to learn from industry experts and connect with fellow researchers.</p>
+                <a href="{{ url_for('registration') }}" class="form-button me-3">
+                    <i class="fas fa-user-plus me-2"></i>Register Now
+                </a>
+                <a href="{{ url_for('schedule') }}" class="btn btn-outline-primary btn-lg">
+                    <i class="fas fa-calendar me-2"></i>View Schedule
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

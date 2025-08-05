@@ -1,0 +1,94 @@
+{% extends "base.html" %}
+
+{% block title %}Workshop Schedule{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <h1 class="section-header text-center mb-5">Workshop Schedule</h1>
+    
+    <!-- Day 1 -->
+    <div class="schedule-day">
+        <div class="schedule-header">
+            <h3>{{ schedule.day1.title }}</h3>
+            <p class="mb-0"><i class="fas fa-calendar-day me-2"></i>{{ schedule.day1.date }}</p>
+        </div>
+        <div class="schedule-content">
+            {% for session in schedule.day1.sessions %}
+            <div class="schedule-session">
+                <div class="row align-items-center">
+                    <div class="col-md-3">
+                        <span class="time-badge">{{ session.time }}</span>
+                    </div>
+                    <div class="col-md-6">
+                        <h6 class="mb-1">{{ session.event }}</h6>
+                    </div>
+                    <div class="col-md-3 text-end">
+                        {% if session.speaker %}
+                        <span class="speaker-badge">{{ session.speaker }}</span>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+
+    <!-- Day 2 -->
+    <div class="schedule-day">
+        <div class="schedule-header">
+            <h3>{{ schedule.day2.title }}</h3>
+            <p class="mb-0"><i class="fas fa-calendar-day me-2"></i>{{ schedule.day2.date }}</p>
+        </div>
+        <div class="schedule-content">
+            {% for session in schedule.day2.sessions %}
+            <div class="schedule-session">
+                <div class="row align-items-center">
+                    <div class="col-md-3">
+                        <span class="time-badge">{{ session.time }}</span>
+                    </div>
+                    <div class="col-md-6">
+                        <h6 class="mb-1">{{ session.event }}</h6>
+                    </div>
+                    <div class="col-md-3 text-end">
+                        {% if session.speaker %}
+                        <span class="speaker-badge">{{ session.speaker }}</span>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+
+    <!-- Additional Info -->
+    <div class="mt-5">
+        <div class="row">
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="fas fa-map-marker-alt me-2 text-primary"></i>Venue</h5>
+                        <p class="card-text">
+                            Indian Institute of Science (IISc)<br>
+                            CV Raman Auditorium<br>
+                            Bangalore, Karnataka 560012
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="fas fa-info-circle me-2 text-primary"></i>Important Notes</h5>
+                        <ul class="list-unstyled mb-0">
+                            <li><i class="fas fa-check text-success me-2"></i>All sessions include Q&A</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Lunch and refreshments provided</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Certificate of participation</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Workshop materials included</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

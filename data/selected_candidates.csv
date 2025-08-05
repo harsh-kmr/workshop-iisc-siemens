@@ -1,0 +1,21 @@
+name,email,institution,category,research_area,status
+Priya Sharma,priya.sharma@student.iisc.ac.in,Indian Institute of Science,Student,Deep Learning,Confirmed
+Rajesh Kumar,rajesh.kumar@nitk.edu.in,NIT Karnataka,Faculty,Computer Vision,Confirmed
+Anita Patel,anita.patel@gmail.com,Siemens Technology,Industry,Industrial AI,Pending
+Arjun Reddy,arjun.reddy@bits-pilani.ac.in,BITS Pilani,Student,Natural Language Processing,Confirmed
+Dr. Sunitha Rao,sunitha.rao@iisc.ac.in,Indian Institute of Science,Faculty,Machine Learning,Confirmed
+Vikram Singh,vikram.singh@tcs.com,Tata Consultancy Services,Industry,AI Ethics,Confirmed
+Kavya Nair,kavya.nair@vit.ac.in,VIT University,Student,Reinforcement Learning,Pending
+Sanjay Gupta,sanjay.gupta@infosys.com,Infosys Limited,Industry,Computer Vision,Confirmed
+Meera Krishnan,meera.k@manipal.edu,Manipal Institute of Technology,Faculty,Neural Networks,Confirmed
+Rohit Jain,rohit.jain@student.iitb.ac.in,IIT Bombay,Student,Robotics,Confirmed
+Dr. Lakshmi Iyer,lakshmi.iyer@iiitb.ac.in,IIIT Bangalore,Faculty,Data Science,Confirmed
+Suresh Babu,suresh.babu@wipro.com,Wipro Technologies,Industry,Machine Learning,Pending
+Deepika Mishra,deepika.mishra@nit.ac.in,NIT Trichy,Student,AI in Healthcare,Confirmed
+Arun Kumar,arun.kumar@cognizant.com,Cognizant Technology Solutions,Industry,Automation,Confirmed
+Ravi Shankar,ravi.shankar@student.iisc.ac.in,Indian Institute of Science,Student,Computer Vision,Confirmed
+Dr. Nandini Patel,nandini.patel@pes.edu,PES University,Faculty,Artificial Intelligence,Confirmed
+Kiran Reddy,kiran.reddy@mindtree.com,Mindtree Limited,Industry,Deep Learning,Pending
+Shweta Agarwal,shweta.agarwal@bmsit.in,BMS Institute of Technology,Faculty,Pattern Recognition,Confirmed
+Manish Verma,manish.verma@student.iitd.ac.in,IIT Delhi,Student,Machine Learning,Confirmed
+Pooja Srinivasan,pooja.s@accenture.com,Accenture Solutions,Industry,AI Strategy,Confirmed
