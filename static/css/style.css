@@ -4,30 +4,103 @@ body {
     padding-top: 76px; /* Account for fixed navbar */
 }
 
+/* Navbar Styles */
+.navbar-nav .nav-link {
+    opacity: 1 !important;
+    color: rgba(255, 255, 255, 0.95) !important;
+    transition: all 0.3s ease;
+    position: relative;
+    padding: 8px 16px !important;
+    border-radius: 8px;
+}
+
+.navbar-nav .nav-link:hover {
+    color: rgba(255, 255, 255, 1) !important;
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-brand {
+    transition: all 0.3s ease;
+}
+
+.navbar-brand:hover {
+    transform: scale(1.05);
+    color: rgba(255, 255, 255, 1) !important;
+}
+
 .main-content {
     min-height: calc(100vh - 200px);
 }
 
 .hero-section {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #ec6602 0%, #009999 70%);
     color: white;
-    padding: 100px 0;
+    padding: 0;
     margin-bottom: 0;
+    position: relative;
+    overflow: hidden;
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 70%;
+    height: 100%;
+    background-image: url('/static/iisc_building.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 100% 0 0 0;
+    z-index: 1;
+}
+
+.hero-section .text-content {
+    padding: 60px;
+    position: relative;
+    z-index: 2;
+    max-width: none;
 }
 
 .hero-section h1 {
     font-size: 3.5rem;
     font-weight: 700;
     margin-bottom: 20px;
+    color: #ffffff;
 }
 
 .hero-section .lead {
     font-size: 1.3rem;
     margin-bottom: 30px;
+    color: #ffffff;
+}
+
+/* Hero Section Button Animation */
+.hero-section .btn {
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section .btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    background-color: rgba(255, 255, 255, 0.95) !important;
+    color: #009999 !important;
+    border-color: transparent;
+}
+
+.hero-section .btn:active {
+    transform: translateY(-1px);
 }
 
 .section-header {
-    color: #2c3e50;
+    color: #ec6602;
     margin-bottom: 40px;
     font-weight: 600;
 }
@@ -58,7 +131,7 @@ body {
 
 .scope-item {
     background: #f8f9fa;
-    border-left: 4px solid #007bff;
+    border-left: 4px solid #ec6602;
     padding: 15px 20px;
     margin-bottom: 15px;
     border-radius: 0 10px 10px 0;
@@ -67,7 +140,7 @@ body {
 
 .scope-item:hover {
     background: #e3f2fd;
-    border-left-color: #1976d2;
+    border-left-color: #009999;
 }
 
 .schedule-day {
@@ -79,7 +152,7 @@ body {
 }
 
 .schedule-header {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #ec6602 0%, #009999 100%);
     color: white;
     padding: 20px;
     margin: 0;
@@ -100,7 +173,7 @@ body {
 }
 
 .time-badge {
-    background: #007bff;
+    background: #ec6602;
     color: white;
     padding: 5px 12px;
     border-radius: 20px;
@@ -109,7 +182,7 @@ body {
 }
 
 .speaker-badge {
-    background: #28a745;
+    background: #009999;
     color: white;
     padding: 3px 10px;
     border-radius: 15px;
@@ -132,7 +205,7 @@ body {
 }
 
 .form-button {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #ec6602 0%, #009999 100%);
     border: none;
     padding: 15px 40px;
     border-radius: 50px;
@@ -157,7 +230,7 @@ body {
 }
 
 .table thead th {
-    background: #007bff;
+    background: #ec6602;
     color: white;
     border: none;
     font-weight: 600;
@@ -181,7 +254,7 @@ body {
 }
 
 .stats-section {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #ec6602 0%, #009999 100%);
     color: white;
     padding: 60px 0;
     margin: 40px 0;

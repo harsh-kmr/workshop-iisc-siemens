@@ -6,7 +6,7 @@ app = Flask(__name__)
 
 # Workshop data
 WORKSHOP_DATA = {
-    'title': 'Advanced AI & Machine Learning Workshop',
+    'title': 'Workshop on Artificial Intelligence in Precision Medicine',
     'subtitle': 'IISc-Siemens Collaborative Workshop 2025',
     'about': '''This intensive workshop brings together leading researchers and industry experts 
     to explore the latest developments in artificial intelligence and machine learning. 

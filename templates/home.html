@@ -5,14 +5,16 @@
 {% block content %}
 <!-- Hero Section -->
 <section class="hero-section">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-8 mx-auto text-center">
-                <h1>{{ data.title }}</h1>
-                <p class="lead">{{ data.subtitle }}</p>
-                <a href="{{ url_for('registration') }}" class="btn btn-light btn-lg">
-                    <i class="fas fa-user-plus me-2"></i>Register Now
-                </a>
+    <div class="container-fluid">
+        <div class="row h-100">
+            <div class="col-lg-6 col-md-7 d-flex align-items-center">
+                <div class="text-content w-90">
+                    <h1>{{ data.title }}</h1>
+                    <p class="lead">{{ data.subtitle }}</p>
+                    <a href="{{ url_for('registration') }}" class="btn btn-light btn-lg">
+                        <i class="fas fa-user-plus me-2"></i>Register Now
+                    </a>
+                </div>
             </div>
         </div>
     </div>
@@ -36,13 +38,13 @@
             </div>
             <div class="col-md-3">
                 <div class="stat-item">
-                    <span class="stat-number">50</span>
+                    <span class="stat-number">9</span>
                     <span class="stat-label">Participants</span>
                 </div>
             </div>
             <div class="col-md-3">
                 <div class="stat-item">
-                    <span class="stat-number">12</span>
+                    <span class="stat-number">N/A</span>
                     <span class="stat-label">Sessions</span>
                 </div>
             </div>
