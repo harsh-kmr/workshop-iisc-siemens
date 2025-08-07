@@ -7,81 +7,81 @@ app = Flask(__name__)
 # Workshop data
 WORKSHOP_DATA = {
     'title': 'Workshop on Artificial Intelligence in Precision Medicine',
-    'subtitle': 'IISc-Siemens Collaborative Workshop 2025',
-    'about': '''This intensive workshop brings together leading researchers and industry experts 
-    to explore the latest developments in artificial intelligence and machine learning. 
-    Participants will engage with cutting-edge research, hands-on sessions, and 
-    collaborative projects that bridge academic excellence with industrial innovation.''',
+    'subtitle': 'Open to all Students and Early Career Researchers Interested in Medical Imaging',
+    'about': '''The workshop convenes experts in AI for medical imaging and public health 
+    to highlight recent advances in precision medicine. It focusses on AI's role in 
+    enhancing patient care and public health outcomes.''',
     'scope': [
-        'Deep Learning Architectures and Applications',
-        'Computer Vision and Image Processing',
-        'Natural Language Processing and Understanding',
-        'Reinforcement Learning and Decision Making',
-        'AI Ethics and Responsible AI Development',
-        'Industry 4.0 and AI Integration in Manufacturing'
+        'Keynote addresses from experts in AI & precision medicine',
+        'Reconstruction, registration, segmentation on various modalities',
+        'Population-level probabilistic modelling',
+        'Applications like computer-aided diagnosis, therapeutic planning and follow-up',
+        'Hands-on sessions on Medical Imaging AI Methods & Tools'
     ],
     'speakers': [
         {
-            'name': 'Dr. Priya Sharma',
-            'title': 'Professor, Department of Computer Science, IISc',
-            'expertise': 'Deep Learning and Neural Networks',
-            'image': 'speaker1.jpg'
-        },
-        {
-            'name': 'Dr. Michael Weber',
-            'title': 'Senior Research Scientist, Siemens Technology',
-            'expertise': 'Industrial AI and Automation',
-            'image': 'speaker2.jpg'
-        },
-        {
-            'name': 'Dr. Rajesh Kumar',
-            'title': 'AI Research Lead, IISc',
-            'expertise': 'Computer Vision and Robotics',
-            'image': 'speaker3.jpg'
-        },
-        {
-            'name': 'Dr. Anna Mueller',
-            'title': 'Director of AI Innovation, Siemens',
-            'expertise': 'AI Ethics and Responsible AI',
-            'image': 'speaker4.jpg'
+            'name': 'Prof. M Tanveer',
+            'title': 'Professor, Department of Mathematics, Indian Institute of Technology Indore',
+            'expertise': 'IEEE CIS Distinguished Lecturer, INSA Distinguished Lecture Fellow, INSA Associate Fellow and SERB Ramanujan Fellow',
+            'bio': 'OPTImization for MAchine Learning (OPTIMAL) Research Lab',
+            'bio_url': 'https://mtanveer.profiles.iiti.ac.in/leader.php',
+            'image': 'https://mtanveer.profiles.iiti.ac.in/images/Tanveer.jpg'
         }
     ]
 }
 
 SCHEDULE_DATA = {
     'day1': {
-        'date': 'August 15, 2025',
-        'title': 'Day 1: Foundations and Theory',
+        'date': 'September 11, 2025',
+        'title': 'Day 1',
         'sessions': [
-            {'time': '09:00 - 09:30', 'event': 'Registration and Welcome Coffee'},
-            {'time': '09:30 - 10:30', 'event': 'Opening Keynote: The Future of AI', 'speaker': 'Dr. Priya Sharma'},
-            {'time': '10:30 - 11:00', 'event': 'Coffee Break'},
-            {'time': '11:00 - 12:00', 'event': 'Deep Learning Fundamentals', 'speaker': 'Dr. Rajesh Kumar'},
-            {'time': '12:00 - 13:00', 'event': 'Lunch Break'},
-            {'time': '13:00 - 14:00', 'event': 'Neural Network Architectures', 'speaker': 'Dr. Priya Sharma'},
-            {'time': '14:00 - 15:00', 'event': 'Hands-on Session: Building Neural Networks'},
-            {'time': '15:00 - 15:30', 'event': 'Tea Break'},
-            {'time': '15:30 - 16:30', 'event': 'Computer Vision Applications', 'speaker': 'Dr. Rajesh Kumar'},
-            {'time': '16:30 - 17:00', 'event': 'Day 1 Wrap-up and Q&A'}
+            {'time': 'TBA', 'event': 'Schedule to be updated soon'},
         ]
     },
     'day2': {
-        'date': 'August 16, 2025',
-        'title': 'Day 2: Applications and Industry Integration',
+        'date': 'September 12, 2025',
+        'title': 'Day 2',
         'sessions': [
-            {'time': '09:00 - 09:30', 'event': 'Welcome and Day 2 Overview'},
-            {'time': '09:30 - 10:30', 'event': 'AI in Industrial Settings', 'speaker': 'Dr. Michael Weber'},
-            {'time': '10:30 - 11:00', 'event': 'Coffee Break'},
-            {'time': '11:00 - 12:00', 'event': 'Responsible AI and Ethics', 'speaker': 'Dr. Anna Mueller'},
-            {'time': '12:00 - 13:00', 'event': 'Lunch Break'},
-            {'time': '13:00 - 14:30', 'event': 'Industry 4.0 Case Studies', 'speaker': 'Dr. Michael Weber'},
-            {'time': '14:30 - 15:00', 'event': 'Tea Break'},
-            {'time': '15:00 - 16:00', 'event': 'Project Presentations by Participants'},
-            {'time': '16:00 - 16:30', 'event': 'Panel Discussion: Future Collaborations'},
-            {'time': '16:30 - 17:00', 'event': 'Closing Ceremony and Certificate Distribution'}
+            {'time': 'TBA', 'event': 'Schedule to be updated soon'},
         ]
     }
 }
+
+# Original schedule format for reference:
+# SCHEDULE_DATA = {
+#     'day1': {
+#         'date': 'September 11, 2025',
+#         'title': 'Day 1: Workshop Sessions',
+#         'sessions': [
+#             {'time': '09:00 - 09:30', 'event': 'Registration and Welcome Coffee'},
+#             {'time': '09:30 - 10:30', 'event': 'Opening Keynote: The Future of AI', 'speaker': 'Dr. Priya Sharma'},
+#             {'time': '10:30 - 11:00', 'event': 'Coffee Break'},
+#             {'time': '11:00 - 12:00', 'event': 'Deep Learning Fundamentals', 'speaker': 'Dr. Rajesh Kumar'},
+#             {'time': '12:00 - 13:00', 'event': 'Lunch Break'},
+#             {'time': '13:00 - 14:00', 'event': 'Neural Network Architectures', 'speaker': 'Dr. Priya Sharma'},
+#             {'time': '14:00 - 15:00', 'event': 'Hands-on Session: Building Neural Networks'},
+#             {'time': '15:00 - 15:30', 'event': 'Tea Break'},
+#             {'time': '15:30 - 16:30', 'event': 'Computer Vision Applications', 'speaker': 'Dr. Rajesh Kumar'},
+#             {'time': '16:30 - 17:00', 'event': 'Day 1 Wrap-up and Q&A'}
+#         ]
+#     },
+#     'day2': {
+#         'date': 'September 12, 2025',
+#         'title': 'Day 2: Poster Sessions',
+#         'sessions': [
+#             {'time': '09:00 - 09:30', 'event': 'Welcome and Day 2 Overview'},
+#             {'time': '09:30 - 10:30', 'event': 'AI in Industrial Settings', 'speaker': 'Dr. Michael Weber'},
+#             {'time': '10:30 - 11:00', 'event': 'Coffee Break'},
+#             {'time': '11:00 - 12:00', 'event': 'Responsible AI and Ethics', 'speaker': 'Dr. Anna Mueller'},
+#             {'time': '12:00 - 13:00', 'event': 'Lunch Break'},
+#             {'time': '13:00 - 14:30', 'event': 'Industry 4.0 Case Studies', 'speaker': 'Dr. Michael Weber'},
+#             {'time': '14:30 - 15:00', 'event': 'Tea Break'},
+#             {'time': '15:00 - 16:00', 'event': 'Project Presentations by Participants'},
+#             {'time': '16:00 - 16:30', 'event': 'Panel Discussion: Future Collaborations'},
+#             {'time': '16:30 - 17:00', 'event': 'Closing Ceremony and Certificate Distribution'}
+#         ]
+#     }
+# }
 
 @app.route('/')
 def home():
@@ -93,9 +93,10 @@ def schedule():
 
 @app.route('/registration')
 def registration():
-    # Google Form URL (dummy)
-    form_url = "https://forms.google.com/workshop-registration"
-    return render_template('registration.html', form_url=form_url)
+    # Google Form URLs
+    form_url = "https://forms.gle/WZJ5ZG8TZ22F6FYV6"  # Short URL for external link
+    embed_url = "https://docs.google.com/forms/d/e/1FAIpQLSea6FSMJYQgVI5488sklrNo5bGrkG9uz4HpnW9TRmXmkMjA-w/viewform?embedded=true"
+    return render_template('registration.html', form_url=form_url, embed_url=embed_url)
 
 @app.route('/selected-candidates')
 def selected_candidates():
@@ -108,6 +109,10 @@ def selected_candidates():
             candidates = list(csv_reader)
     
     return render_template('selected_candidates.html', candidates=candidates)
+
+@app.route('/flyer')
+def flyer():
+    return render_template('flyer.html')
 
 if __name__ == '__main__':
     app.run(debug=True, host='0.0.0.0', port=5000)

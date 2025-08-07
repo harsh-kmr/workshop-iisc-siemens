@@ -14,26 +14,26 @@
                     <h5 class="card-title"><i class="fas fa-info-circle me-2 text-primary"></i>Registration Information</h5>
                     <div class="row">
                         <div class="col-md-6">
-                            <h6>Registration Deadline:</h6>
-                            <p><strong>August 10, 2025</strong></p>
+                            <h6>Last day to Register:</h6>
+                            <p><strong>August 29, 2025</strong></p>
                             
-                            <h6>Workshop Dates:</h6>
-                            <p><strong>August 15-16, 2025</strong></p>
+                            <h6>Poster Soft Copy Submission:</h6>
+                            <p><strong>September 3, 2025</strong></p>
+                            
+                            <h6>Workshop/Poster Session:</h6>
+                            <p><strong>September 11-12, 2025</strong></p>
                             
                             <h6>Venue:</h6>
-                            <p><strong>IISc, Bangalore</strong></p>
+                            <p><strong>SERC Auditorium - Indian Institute of Science, Bengaluru</strong></p>
                         </div>
                         <div class="col-md-6">
                             <h6>Registration Fee:</h6>
-                            <ul class="list-unstyled">
-                                <li><strong>Students:</strong> ₹500</li>
-                                <li><strong>Faculty:</strong> ₹1,000</li>
-                                <li><strong>Industry:</strong> ₹2,000</li>
-                            </ul>
+                            <p class="text-success"><strong><i class="fas fa-gift me-2"></i>No charges applied</strong></p>
+                            <p class="text-muted small">This workshop is free for all participants</p>
                             
                             <h6>Includes:</h6>
                             <ul class="list-unstyled">
-                                <li><i class="fas fa-check text-success me-2"></i>Workshop materials</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Registration Kit</li>
                                 <li><i class="fas fa-check text-success me-2"></i>Lunch & refreshments</li>
                                 <li><i class="fas fa-check text-success me-2"></i>Certificate</li>
                             </ul>
@@ -45,13 +45,15 @@
             <!-- Registration Requirements -->
             <div class="card mb-4">
                 <div class="card-body">
-                    <h5 class="card-title"><i class="fas fa-clipboard-list me-2 text-primary"></i>Requirements</h5>
+                    <h5 class="card-title"><i class="fas fa-clipboard-list me-2 text-primary"></i>Who Can Attend</h5>
                     <ul>
-                        <li>Basic knowledge of programming (Python preferred)</li>
-                        <li>Undergraduate degree in Engineering, Computer Science, or related field</li>
-                        <li>Laptop with Python 3.7+ installed</li>
-                        <li>Motivation to learn AI/ML concepts</li>
+                        <li>Students and Early Career Researchers interested in Medical Imaging</li>
+                        <li>Background in Engineering, Computer Science, Medicine, or related fields</li>
+                        <li>Interest in AI applications for precision medicine</li>
+                        <li>Poster submission is mandatory for attending the workshop</li>
+                        <li>Three Best Poster Prizes will be awarded</li>
                     </ul>
+                    <p class="text-info"><strong>Note:</strong> Accommodation and Registration Fees Waivers available based on first come first serve basis</p>
                 </div>
             </div>
 
@@ -64,23 +66,28 @@
                     <!-- Google Form Embed -->
                     <div class="mb-4">
                         <p><strong>Registration Form:</strong></p>
-                        <p class="text-muted mb-4">Please fill out the Google Form to complete your registration. You will receive a confirmation email with payment details.</p>
+                        <p class="text-muted mb-4">Please fill out the form below to complete your registration. Since this workshop is free, no payment is required.</p>
                         
-                        <a href="{{ form_url }}" target="_blank" class="form-button">
-                            <i class="fas fa-external-link-alt me-2"></i>
-                            Open Registration Form
-                        </a>
-                    </div>
-                    
-                    <!-- Alternative: Embedded form placeholder -->
-                    <div class="mt-5">
-                        <h5>Google Form Preview</h5>
-                        <div class="border rounded p-4 bg-light">
-                            <p class="text-muted text-center">
-                                <i class="fas fa-forms fa-3x mb-3 d-block"></i>
-                                Google Form will be embedded here<br>
-                                <small>Form URL: {{ form_url }}</small>
-                            </p>
+                        <!-- Embedded Google Form -->
+                        <div class="form-container" style="border: 1px solid #ddd; border-radius: 10px; overflow: hidden;">
+                            <iframe src="{{ embed_url }}" 
+                                    width="100%" 
+                                    height="800" 
+                                    frameborder="0" 
+                                    marginheight="0" 
+                                    marginwidth="0"
+                                    style="border-radius: 10px;">
+                                Loading…
+                            </iframe>
+                        </div>
+                        
+                        <!-- Fallback link -->
+                        <div class="text-center mt-3">
+                            <small class="text-muted">Having trouble with the form? </small>
+                            <a href="{{ form_url }}" target="_blank" class="btn btn-outline-primary btn-sm">
+                                <i class="fas fa-external-link-alt me-2"></i>
+                                Open in New Tab
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -92,10 +99,16 @@
                     <h5 class="card-title"><i class="fas fa-envelope me-2 text-primary"></i>Questions?</h5>
                     <p>If you have any questions about the registration process, please contact us:</p>
                     <ul class="list-unstyled">
-                        <li><i class="fas fa-envelope me-2"></i>Email: workshop@iisc.ac.in</li>
-                        <li><i class="fas fa-phone me-2"></i>Phone: +91-80-2293-2001</li>
-                        <li><i class="fas fa-clock me-2"></i>Office Hours: 9:00 AM - 5:00 PM (Monday-Friday)</li>
+                        <li><i class="fas fa-envelope me-2"></i>Email: <a href="mailto:vaanathi@iisc.ac.in">vaanathi@iisc.ac.in</a> (Dr. Vaanathi Sundaresan)</li>
+                        <li><i class="fas fa-envelope me-2"></i>Email: <a href="mailto:pavithras12@iisc.ac.in">pavithras12@iisc.ac.in</a> (Pavithra S)</li>
                     </ul>
+                    
+                    <div class="mt-4 p-3 bg-light rounded">
+                        <small class="text-muted">
+                            <i class="fas fa-info-circle me-2"></i>
+                            This workshop is supported under the CSR initiative of Siemens Healthineers
+                        </small>
+                    </div>
                 </div>
             </div>
         </div>
