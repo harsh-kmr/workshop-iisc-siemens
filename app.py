@@ -33,55 +33,36 @@ WORKSHOP_DATA = {
 SCHEDULE_DATA = {
     'day1': {
         'date': 'September 11, 2025',
-        'title': 'Day 1',
+        'title': 'Day 1: CDS, IISc (SERC Auditorium, IISc)',
         'sessions': [
-            {'time': 'TBA', 'event': 'Schedule to be updated soon'},
+            {'time': '09:30-10:00', 'event': 'Registration and Setting up posters'},
+            {'time': '10:00-10:05', 'event': 'Welcome address'},
+            {'time': '10:05-10:35', 'event': 'Keynote address', 'speaker': 'Kalavati G V, Executive Director and Head of Development Centre, Siemens Healthineers'},
+            {'time': '10:35-11:15', 'event': 'Talk 1: AI for Precision Medicine: Used case from Oncology', 'speaker': 'Manasi Datar, Research Professional, Medical Image Analysis, Siemens Healthineers'},
+            {'time': '11:15-11:45', 'event': 'Poster Session 1 / Tea break'},
+            {'time': '11:45-12:30', 'event': 'Talk 2: Advancing the Diagnosis of Alzheimer\'s Disease: The Role of Shallow and Deep Learning Algorithms', 'speaker': 'Prof. M Tanveer, Professor, Indian Institute of Technology Indore'},
+            {'time': '12:30-13:15', 'event': 'Talk 3: AI in Gastroenterology - current evidence, potential applications and ethical challenges', 'speaker': 'Dr. Uday Shivaji, Medical Gastroenterologist, Mazumdar Shaw Medical Center'},
+            {'time': '13:15-14:30', 'event': 'Poster session & Lunch'},
+            {'time': '14:30-16:00', 'event': 'Hands on session 1: Intro to Machine learning techniques for medical image analysis – I'},
+            {'time': '16:00-16:30', 'event': 'Poster Session 2 / Tea break / Networking'},
+            {'time': '16:30-18:00', 'event': 'Hands on session 2: Machine learning techniques for medical image analysis – II'}
         ]
     },
     'day2': {
         'date': 'September 12, 2025',
-        'title': 'Day 2',
+        'title': 'Day 2: CDS, IISc (SERC Auditorium, IISc)',
         'sessions': [
-            {'time': 'TBA', 'event': 'Schedule to be updated soon'},
+            {'time': '09:15-10:00', 'event': 'Registration and Setting up posters'},
+            {'time': '10:00-11:00', 'event': 'Talk 1: Transforming healthcare with AI in precision medicine', 'speaker': 'Sanjay Chaudhary, Head, Digital & Automation, Siemens Healthineers'},
+            {'time': '11:00-11:30', 'event': 'Poster session 3 / Tea break'},
+            {'time': '11:30-13:15', 'event': 'Hands on session 3: MONAI Labelling Intro + Intracranial Hemorrhage (ICH) Classification with MONAI Demo: BraTS 2018 3D Segmentation using MONAI\'s Model Zoo'},
+            {'time': '13:15-14:30', 'event': 'Poster session & Lunch Break'},
+            {'time': '14:30-16:00', 'event': 'Hands on session 4: MR Recon Open Recon and Open Apps (post processing)'},
+            {'time': '16:00-17:00', 'event': 'Siemens Healthineers CSR and IISc Collaboration Research Outcomes'},
+            {'time': '17:00-17:30', 'event': 'Awards and thank you note'}
         ]
     }
 }
-
-# Original schedule format for reference:
-# SCHEDULE_DATA = {
-#     'day1': {
-#         'date': 'September 11, 2025',
-#         'title': 'Day 1: Workshop Sessions',
-#         'sessions': [
-#             {'time': '09:00 - 09:30', 'event': 'Registration and Welcome Coffee'},
-#             {'time': '09:30 - 10:30', 'event': 'Opening Keynote: The Future of AI', 'speaker': 'Dr. Priya Sharma'},
-#             {'time': '10:30 - 11:00', 'event': 'Coffee Break'},
-#             {'time': '11:00 - 12:00', 'event': 'Deep Learning Fundamentals', 'speaker': 'Dr. Rajesh Kumar'},
-#             {'time': '12:00 - 13:00', 'event': 'Lunch Break'},
-#             {'time': '13:00 - 14:00', 'event': 'Neural Network Architectures', 'speaker': 'Dr. Priya Sharma'},
-#             {'time': '14:00 - 15:00', 'event': 'Hands-on Session: Building Neural Networks'},
-#             {'time': '15:00 - 15:30', 'event': 'Tea Break'},
-#             {'time': '15:30 - 16:30', 'event': 'Computer Vision Applications', 'speaker': 'Dr. Rajesh Kumar'},
-#             {'time': '16:30 - 17:00', 'event': 'Day 1 Wrap-up and Q&A'}
-#         ]
-#     },
-#     'day2': {
-#         'date': 'September 12, 2025',
-#         'title': 'Day 2: Poster Sessions',
-#         'sessions': [
-#             {'time': '09:00 - 09:30', 'event': 'Welcome and Day 2 Overview'},
-#             {'time': '09:30 - 10:30', 'event': 'AI in Industrial Settings', 'speaker': 'Dr. Michael Weber'},
-#             {'time': '10:30 - 11:00', 'event': 'Coffee Break'},
-#             {'time': '11:00 - 12:00', 'event': 'Responsible AI and Ethics', 'speaker': 'Dr. Anna Mueller'},
-#             {'time': '12:00 - 13:00', 'event': 'Lunch Break'},
-#             {'time': '13:00 - 14:30', 'event': 'Industry 4.0 Case Studies', 'speaker': 'Dr. Michael Weber'},
-#             {'time': '14:30 - 15:00', 'event': 'Tea Break'},
-#             {'time': '15:00 - 16:00', 'event': 'Project Presentations by Participants'},
-#             {'time': '16:00 - 16:30', 'event': 'Panel Discussion: Future Collaborations'},
-#             {'time': '16:30 - 17:00', 'event': 'Closing Ceremony and Certificate Distribution'}
-#         ]
-#     }
-# }
 
 @app.route('/')
 def home():
