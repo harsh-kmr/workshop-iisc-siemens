@@ -11,6 +11,11 @@ WORKSHOP_DATA = {
     'about': '''The workshop convenes experts in AI for medical imaging and public health 
     to highlight recent advances in precision medicine. It focusses on AI's role in 
     enhancing patient care and public health outcomes.''',
+    'location': {
+        'venue': 'CDS, IISc (SERC Auditorium, IISc)',
+        'address': 'Indian Institute of Science, Bangalore, Karnataka, India',
+        'map_url': 'https://maps.app.goo.gl/6KbWYLzkqYbzJac39?g_st=aw'
+    },
     'scope': [
         'Keynote addresses from experts in AI & precision medicine',
         'Reconstruction, registration, segmentation on various modalities',
@@ -21,36 +26,43 @@ WORKSHOP_DATA = {
     'speakers': [
         {
             'name': 'Kalavati G V',
-            'title': 'Executive Director and Head of Development Centre, Siemens Healthineers'
+            'title': 'Executive Director and Head of Development Centre, Siemens Healthineers',
+            'bio_url': 'https://in.linkedin.com/in/kalavathig',
+            
         },
         {
             'name': 'Manasi Datar',
-            'title': 'Research Professional, Medical Image Analysis, Siemens Healthineers'
+            'title': 'Senior Specialist - Research and Technology, Siemens Healthineers',
+            'bio_url': 'https://manasidatar.github.io/',
         },
         {
             'name': 'Prof. M Tanveer',
             'title': 'Professor, Department of Mathematics, Indian Institute of Technology Indore',
             'bio_url': 'https://mtanveer.profiles.iiti.ac.in/leader.php',
-            'image': 'https://mtanveer.profiles.iiti.ac.in/images/Tanveer.jpg'
         },
         {
             'name': 'Dr. Uday Shivaji',
-            'title': 'Medical Gastroenterologist, Mazumdar Shaw Medical Center'
+            'title': 'Senior Consultant - Medical Gastroenterologist, Mazumdar Shaw Medical Center',
+            'bio_url': 'https://www.narayanahealth.org/doctors/dr-uday-nagesh-shivaji-gastroenterologist',
         },
         {
             'name': 'Sanjay Chaudhary',
-            'title': 'Head, Digital & Automation, Siemens Healthineers'
+            'title': 'Senior Vice President of R&D, Siemens Healthineers India',
+            'bio_url': 'https://in.linkedin.com/in/sanjay-chaudhary-2205596',
         },
         {
             'name': 'Shwetanjali K',
-            'title': 'Siemens Healthineers / Organizer'
+            'title': 'CSR Head, Siemens Healthineers / Organizer',
+            'bio_url': 'https://www.womenlifthealth.org/profile/shwetanjali-kumari/',
         },
         {
             'name': 'Vaanathi Sundaresan',
-            'title': 'IISc / Organizer'
+            'title': 'Assistant Professor, Indian Institute of Science (IISc) / Organizer',
+            'bio_url': 'https://cds.iisc.ac.in/faculty/vaanathi/',
         }
     ]
 }
+
 
 SCHEDULE_DATA = {
     'day1': {

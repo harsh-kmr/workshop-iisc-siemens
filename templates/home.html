@@ -32,8 +32,8 @@
             </div>
             <div class="col-md-3">
                 <div class="stat-item">
-                    <span class="stat-number">1</span>
-                    <span class="stat-label">Expert Speaker</span>
+                    <span class="stat-number">7</span>
+                    <span class="stat-label">Expert Speakers</span>
                 </div>
             </div>
             <div class="col-md-3">
@@ -44,7 +44,7 @@
             </div>
             <div class="col-md-3">
                 <div class="stat-item">
-                    <span class="stat-number">TBA</span>
+                    <span class="stat-number">8</span>
                     <span class="stat-label">Sessions</span>
                 </div>
             </div>
@@ -59,6 +59,24 @@
             <div class="col-lg-8 mx-auto">
                 <h2 class="section-header text-center">About the Workshop</h2>
                 <p class="lead text-center">{{ data.about }}</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Location Section -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto text-center">
+                <h2 class="section-header">Location & Venue</h2>
+                <div class="location-info">
+                    <h4 class="text-primary mb-3">{{ data.location.venue }}</h4>
+                    <p class="lead mb-4">{{ data.location.address }}</p>
+                    <a href="{{ data.location.map_url }}" target="_blank" class="btn btn-primary btn-lg">
+                        <i class="fas fa-map-marker-alt me-2"></i>View on Google Maps
+                    </a>
+                </div>
             </div>
         </div>
     </div>
@@ -85,7 +103,38 @@
 <section class="py-5 bg-light">
     <div class="container">
         <h2 class="section-header text-center">Our Speakers</h2>
-        <div id="speakersCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div id="speakersCarousel" class="carousel slide" data-bs-ride="carousel" style="background-color: #0980f7; border-radius: 10px; padding: 20px;">
+            <style>
+                #speakersCarousel .carousel-control-prev,
+                #speakersCarousel .carousel-control-next {
+                    background-color: rgba(255, 255, 255, 0.8);
+                    border-radius: 50%;
+                    width: 50px;
+                    height: 50px;
+                    top: 50%;
+                    transform: translateY(-50%);
+                    border: 2px solid #fff;
+                    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+                }
+                #speakersCarousel .carousel-control-prev:hover,
+                #speakersCarousel .carousel-control-next:hover {
+                    background-color: rgba(255, 255, 255, 1);
+                    transform: translateY(-50%) scale(1.1);
+                }
+                #speakersCarousel .carousel-control-prev-icon,
+                #speakersCarousel .carousel-control-next-icon {
+                    filter: invert(1);
+                    width: 20px;
+                    height: 20px;
+                }
+                #speakersCarousel .carousel-indicators button {
+                    background-color: rgba(255, 255, 255, 0.7);
+                    border: 1px solid #fff;
+                }
+                #speakersCarousel .carousel-indicators .active {
+                    background-color: #fff;
+                }
+            </style>
             <!-- Carousel Indicators -->
             <div class="carousel-indicators">
                 {% for i in range((data.speakers|length + 2) // 3) %}
@@ -131,7 +180,7 @@
                                     {% endif %}
                                     {% if speaker.bio_url %}
                                     <p class="card-text">
-                                        <a href="{{ speaker.bio_url }}" target="_blank" class="btn btn-outline-primary btn-sm">
+                                        <a href="{{ speaker.bio_url }}" target="_blank" class="btn btn-outline-primary">
                                             <i class="fas fa-external-link-alt me-1"></i>
                                             View Bio
                                         </a>
