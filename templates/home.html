@@ -85,48 +85,76 @@
 <section class="py-5 bg-light">
     <div class="container">
         <h2 class="section-header text-center">Our Speakers</h2>
-        <div class="row">
-            {% for speaker in data.speakers %}
-            <div class="col-lg-8 col-md-10 mx-auto mb-4">
-                <div class="card speaker-card h-100">
-                    {% if speaker.image and speaker.image.startswith('http') %}
-                    <div style="height: 300px; background-color: #f8f9fa; display: flex; align-items: center; justify-content: center;">
-                        <img src="{{ speaker.image }}" alt="{{ speaker.name }}" style="max-height: 100%; max-width: 100%; object-fit: contain;">
-                    </div>
-                    {% else %}
-                    <div class="speaker-img">
-                        <i class="fas fa-user"></i>
-                    </div>
-                    {% endif %}
-                    <div class="card-body">
-                        <h5 class="card-title">{{ speaker.name }}</h5>
-                        <p class="card-text text-muted">{{ speaker.title }}</p>
-                        <p class="card-text">
-                            <small class="text-primary">
-                                <i class="fas fa-star me-1"></i>
-                                {{ speaker.expertise }}
-                            </small>
-                        </p>
-                        {% if speaker.bio %}
-                        <p class="card-text">
-                            <small class="text-secondary">
-                                <i class="fas fa-lab me-1"></i>
-                                {{ speaker.bio }}
-                            </small>
-                        </p>
-                        {% endif %}
-                        {% if speaker.bio_url %}
-                        <p class="card-text">
-                            <a href="{{ speaker.bio_url }}" target="_blank" class="btn btn-outline-primary btn-sm">
-                                <i class="fas fa-external-link-alt me-1"></i>
-                                View Bio
-                            </a>
-                        </p>
-                        {% endif %}
+        <div id="speakersCarousel" class="carousel slide" data-bs-ride="carousel">
+            <!-- Carousel Indicators -->
+            <div class="carousel-indicators">
+                {% for i in range((data.speakers|length + 2) // 3) %}
+                <button type="button" data-bs-target="#speakersCarousel" data-bs-slide-to="{{ i }}" {% if i == 0 %}class="active"{% endif %} aria-current="true" aria-label="Slide {{ i + 1 }}"></button>
+                {% endfor %}
+            </div>
+
+            <!-- Carousel Inner -->
+            <div class="carousel-inner">
+                {% for speakers_group in data.speakers|batch(3) %}
+                <div class="carousel-item {% if loop.first %}active{% endif %}">
+                    <div class="row justify-content-center">
+                        {% for speaker in speakers_group %}
+                        <div class="col-lg-4 col-md-6 mb-4">
+                            <div class="card speaker-card h-100">
+                                {% if speaker.image and speaker.image.startswith('http') %}
+                                <div style="height: 250px; background-color: #f8f9fa; display: flex; align-items: center; justify-content: center;">
+                                    <img src="{{ speaker.image }}" alt="{{ speaker.name }}" style="max-height: 100%; max-width: 100%; object-fit: contain;">
+                                </div>
+                                {% else %}
+                                <div class="speaker-img">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                {% endif %}
+                                <div class="card-body">
+                                    <h5 class="card-title">{{ speaker.name }}</h5>
+                                    <p class="card-text text-muted">{{ speaker.title }}</p>
+                                    {% if speaker.expertise %}
+                                    <p class="card-text">
+                                        <small class="text-primary">
+                                            <i class="fas fa-star me-1"></i>
+                                            {{ speaker.expertise }}
+                                        </small>
+                                    </p>
+                                    {% endif %}
+                                    {% if speaker.bio %}
+                                    <p class="card-text">
+                                        <small class="text-secondary">
+                                            <i class="fas fa-lab me-1"></i>
+                                            {{ speaker.bio }}
+                                        </small>
+                                    </p>
+                                    {% endif %}
+                                    {% if speaker.bio_url %}
+                                    <p class="card-text">
+                                        <a href="{{ speaker.bio_url }}" target="_blank" class="btn btn-outline-primary btn-sm">
+                                            <i class="fas fa-external-link-alt me-1"></i>
+                                            View Bio
+                                        </a>
+                                    </p>
+                                    {% endif %}
+                                </div>
+                            </div>
+                        </div>
+                        {% endfor %}
                     </div>
                 </div>
+                {% endfor %}
             </div>
-            {% endfor %}
+
+            <!-- Carousel Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#speakersCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#speakersCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
         </div>
     </div>
 </section>

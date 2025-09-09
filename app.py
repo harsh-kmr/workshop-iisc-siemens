@@ -20,12 +20,34 @@ WORKSHOP_DATA = {
     ],
     'speakers': [
         {
+            'name': 'Kalavati G V',
+            'title': 'Executive Director and Head of Development Centre, Siemens Healthineers'
+        },
+        {
+            'name': 'Manasi Datar',
+            'title': 'Research Professional, Medical Image Analysis, Siemens Healthineers'
+        },
+        {
             'name': 'Prof. M Tanveer',
             'title': 'Professor, Department of Mathematics, Indian Institute of Technology Indore',
-            'expertise': 'IEEE CIS Distinguished Lecturer, INSA Distinguished Lecture Fellow, INSA Associate Fellow and SERB Ramanujan Fellow',
-            'bio': 'OPTImization for MAchine Learning (OPTIMAL) Research Lab',
             'bio_url': 'https://mtanveer.profiles.iiti.ac.in/leader.php',
             'image': 'https://mtanveer.profiles.iiti.ac.in/images/Tanveer.jpg'
+        },
+        {
+            'name': 'Dr. Uday Shivaji',
+            'title': 'Medical Gastroenterologist, Mazumdar Shaw Medical Center'
+        },
+        {
+            'name': 'Sanjay Chaudhary',
+            'title': 'Head, Digital & Automation, Siemens Healthineers'
+        },
+        {
+            'name': 'Shwetanjali K',
+            'title': 'Siemens Healthineers / Organizer'
+        },
+        {
+            'name': 'Vaanathi Sundaresan',
+            'title': 'IISc / Organizer'
         }
     ]
 }
@@ -43,9 +65,9 @@ SCHEDULE_DATA = {
             {'time': '11:45-12:30', 'event': 'Talk 2: Advancing the Diagnosis of Alzheimer\'s Disease: The Role of Shallow and Deep Learning Algorithms', 'speaker': 'Prof. M Tanveer, Professor, Indian Institute of Technology Indore'},
             {'time': '12:30-13:15', 'event': 'Talk 3: AI in Gastroenterology - current evidence, potential applications and ethical challenges', 'speaker': 'Dr. Uday Shivaji, Medical Gastroenterologist, Mazumdar Shaw Medical Center'},
             {'time': '13:15-14:30', 'event': 'Poster session & Lunch'},
-            {'time': '14:30-16:00', 'event': 'Hands on session 1: Intro to Machine learning techniques for medical image analysis – I'},
+            {'time': '14:30-16:00', 'event': 'Hands on session 1: MR Recon Open Recon and Open Apps (post processing)', 'speaker': 'Facilitators: Bhairav Mehta & Ravi Appaji'},
             {'time': '16:00-16:30', 'event': 'Poster Session 2 / Tea break / Networking'},
-            {'time': '16:30-18:00', 'event': 'Hands on session 2: Machine learning techniques for medical image analysis – II'}
+            {'time': '16:30-18:00', 'event': 'Hands on session 2: Intro to Machine learning techniques for medical image analysis – I', 'speaker': 'Facilitators: Pon Deepika & Raghavendra'}
         ]
     },
     'day2': {
@@ -55,14 +77,15 @@ SCHEDULE_DATA = {
             {'time': '09:15-10:00', 'event': 'Registration and Setting up posters'},
             {'time': '10:00-11:00', 'event': 'Talk 1: Transforming healthcare with AI in precision medicine', 'speaker': 'Sanjay Chaudhary, Head, Digital & Automation, Siemens Healthineers'},
             {'time': '11:00-11:30', 'event': 'Poster session 3 / Tea break'},
-            {'time': '11:30-13:15', 'event': 'Hands on session 3: MONAI Labelling Intro + Intracranial Hemorrhage (ICH) Classification with MONAI Demo: BraTS 2018 3D Segmentation using MONAI\'s Model Zoo'},
+            {'time': '11:30-13:15', 'event': 'Hands on session 3: Machine learning techniques for medical image analysis – II', 'speaker': 'Facilitators: Anudeep & Phillip'},
             {'time': '13:15-14:30', 'event': 'Poster session & Lunch Break'},
-            {'time': '14:30-16:00', 'event': 'Hands on session 4: MR Recon Open Recon and Open Apps (post processing)'},
-            {'time': '16:00-17:00', 'event': 'Siemens Healthineers CSR and IISc Collaboration Research Outcomes'},
-            {'time': '17:00-17:30', 'event': 'Awards and thank you note'}
+            {'time': '14:30-16:00', 'event': 'Hands on session 4: MONAI Labelling Intro + Intracranial Hemorrhage (ICH) Classification with MONAI Demo: BraTS 2018 3D Segmentation using MONAI\'s Model Zoo', 'speaker': 'Facilitators: Vaishnavi & Soumya'},
+            {'time': '16:00-17:00', 'event': 'Siemens Healthineers CSR and IISc Collaboration Research Outcomes', 'speaker': 'Shwetanjali K and Vaanathi Sundaresan'},
+            {'time': '17:00-17:30', 'event': 'Awards and Thank You Note'}
         ]
     }
 }
+
 
 @app.route('/')
 def home():
